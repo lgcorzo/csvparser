@@ -13,7 +13,7 @@ Maintained fork of [minio/csvparser](https://github.com/minio/csvparser). It app
 ## 🛡️ Dark Gravity Factory: Technological Sovereignty & Security Rationale
 
 ### 1. Architectural Role in Dark Gravity
-In the **Dark Gravity Autonomous CA/CD Software Factory (V7.2 / V7.3)**, High-throughput streaming CSV parser for processing tabular metric dumps and benchmark outputs without memory buffer bloat in Dark Gravity.
+In the **Dark Gravity Autonomous CA/CD Software Factory**, High-throughput streaming CSV parser for processing tabular metric dumps and benchmark outputs without memory buffer bloat in Dark Gravity.
 
 ### 2. Supply-Chain Sovereignty & Independent Maintenance
 - **Insulation from Upstream License Closures:** When upstream open-source projects close distributions or alter licensing terms, Dark Gravity maintains **semantic mirrors and patched forks** to reduce dependency on upstream commercial distribution shifts.
